@@ -1,0 +1,8 @@
+{
+  "episode": 1150,
+  "score": 198.9314587681797,
+  "total_steps": 18001,
+  "learn_steps": 18001,
+  "timestamp": 1762163082.2371638,
+  "action_mode": "hierarchical"
+}
